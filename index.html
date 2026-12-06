@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gentry &amp; Blade | Premium Men's Barber Shop</title>
+  <meta name="description" content="Gentry & Blade is a premium men's salon. Precision cuts, beard sculpting and refined styling. Book your appointment today.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Social share (after publishing, change og:image to the FULL web address of the image) -->
+  <meta property="og:title" content="Gentry & Blade | Premium Men's Barber Shop">
+  <meta property="og:description" content="Precision. Style. Confidence. Book your appointment today.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/bg-salon.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080808'/%3E%3Cpath d='M30 28l40 44M70 28L30 72' stroke='%23e0bf86' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#home" data-goto="top" aria-label="Gentry & Blade, home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M15 14l18 20M33 14L15 34" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="14" cy="35.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="34" cy="35.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      <span class="logo-text"><b>Gentry &amp; Blade</b><small>Barber Co.</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#home" data-goto="top">Home</a>
+      <a href="#services" data-goto="1:1.4">Services</a>
+      <a href="#downtown" data-goto="footer">Downtown</a>
+      <a href="#about" data-goto="2:0.2">About</a>
+    </nav>
+    <a class="btn-outline" href="#book" data-book>Book Appointment</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO (scrolls away like a normal section) ============ -->
+    <section class="hero" id="home" aria-label="Gentry & Blade">
+      <div class="bg"><img src="images/bg-salon.jpg" alt=""></div>
+      <div class="shade"></div>
+
+      <div class="chair-group">
+        <video class="chair" src="videos/chair-spin.mp4" poster="images/chair.jpg" autoplay muted loop playsinline preload="auto" aria-label="Black leather barber chair slowly rotating"></video>
+      </div>
+
+      <div class="copy copy-1">
+        <p class="eyebrow">Premium Men's Salon</p>
+        <h1 class="title">Precision. Style.<br>Confidence.</h1>
+        <p class="lead rest">More than a haircut. A complete grooming experience designed for the modern gentleman.</p>
+        <div class="actions rest">
+          <a class="btn-gold" href="#book" data-book>Book Your Appointment</a>
+          <a class="btn-link" href="#services" data-goto="1:1.4">Explore Services <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- progress dots + scroll cue -->
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <a class="scroll-cue" href="#services" data-goto="1:1.4">
+        <span class="cue-circle"><i class="bi bi-chevron-down"></i></span>
+        <span>Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ============ STORY PART 1 : "Signature Experience" + services (stays on screen, then scrolls away) ============ -->
+    <section class="story part-1" aria-label="Signature experience and services">
+      <div class="stage">
+
+        <div class="bg"><img src="images/bg-salon.jpg" alt=""></div>
+        <div class="shade"></div>
+        <div class="veil"></div>
+
+        <!-- polished floor running across the whole stage (the chair stands on it) -->
+        <div class="p1-plane" aria-hidden="true"></div>
+
+        <!-- the chair, shown behind the tools next to the services cards -->
+        <div class="chair-group">
+          <div class="p1-glow"></div>
+          <!-- wall shelf: the three tools stand on it -->
+          <div class="p1-unit" aria-hidden="true"></div>
+          <div class="p1-shelf" aria-hidden="true"></div>
+          <div class="p1-shelf p1-shelf-b" aria-hidden="true"></div>
+          <div class="p1-shelf p1-shelf-c" aria-hidden="true"></div>
+          <div class="p1-floor"></div>
+          <div class="p1-shadow"></div>
+          <!-- the same clip, mirrored and faded: the chair's reflection on the polished floor -->
+          <img class="chair chair-reflect" src="images/chair-pose.webp" alt="" aria-hidden="true">
+          <img class="chair" src="images/chair-pose.webp" alt="Black leather barber chair" decoding="async">
+        </div>
+
+        <!-- Signature bouquet (c1): one clean fan composite with shared bottom hinge -->
+        <div class="bouquet" aria-hidden="true">
+          <img class="bq-center" src="images/bq-center.webp" alt="">
+          <img class="bq-trimmer" src="images/bq-trimmer.webp" alt="">
+          <img class="bq-bottle" src="images/bq-bottle.webp" alt="">
+          <img class="bq-scissors" src="images/bq-scissors.webp" alt="">
+          <img class="bq-pomade" src="images/bq-pomade.webp" alt="">
+        </div>
+
+        <!-- individual tools (hidden in Signature; used when Services cards appear) -->
+        <div class="tool t-comb"><img src="images/tool-comb.png" alt="Barber comb"></div>
+        <div class="tool t-razor"><img src="images/tool-razor.png" alt="Detail trimmer"></div>
+        <div class="tool t-clipper"><img src="images/tool-clipper.png" alt="Professional hair clipper"></div>
+        <div class="tool t-shears"><img src="images/tool-scissors.png" alt="Barber shears"></div>
+        <div class="tool t-bottle"><img src="images/tool-bottle.png" alt="Beard oil"></div>
+        <div class="tool t-pomade"><img src="images/tool-pomade.png" alt="Hair pomade"></div>
+
+        <!-- services cards -->
+        <div class="cards" id="services">
+          <article class="card">
+            <img class="card-img" src="images/service-haircut.jpg" alt="">
+            <span class="tag">Popular</span>
+            <div class="card-body">
+              <h3>Haircut</h3>
+              <p>Precision cuts and fades tailored to your style.</p>
+              <a class="btn-mini" href="#book" data-book data-service="Haircut">Book Now</a>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="images/service-beard.jpg" alt="">
+            <span class="tag">Signature</span>
+            <div class="card-body">
+              <h3>Beard Sculpting</h3>
+              <p>Hot towel, expert shaping and a razor-sharp finish.</p>
+              <a class="btn-mini" href="#book" data-book data-service="Beard Sculpting">Book Now</a>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="images/service-styling.jpg" alt="">
+            <span class="tag">New</span>
+            <div class="card-body">
+              <h3>Premium Styling</h3>
+              <p>Tonic, pomade and finishing touches for any occasion.</p>
+              <a class="btn-mini" href="#book" data-book data-service="Premium Styling">Book Now</a>
+            </div>
+          </article>
+        </div>
+        <div class="copy copy-svc">
+          <p class="eyebrow">What We Offer</p>
+          <h2 class="title">Our Services</h2>
+          <p class="lead">Choose your service and book your chair in a minute.</p>
+        </div>
+
+        <div class="copy copy-2">
+          <p class="eyebrow">Premium Experience</p>
+          <h2 class="title">Signature<br>Experience</h2>
+          <p class="lead rest">Premium cuts, hot-towel shaves and personalized styling, crafted by master barbers with only the finest tools.</p>
+          <div class="actions rest">
+            <a class="btn-gold" href="#book" data-book>Book An Appointment</a>
+            <a class="btn-link" href="#services" data-goto="1:1.4">Explore Services <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- progress dots -->
+        <div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <!-- ============ STORY PART 2 : "The Craft", the shop, the glowing ring (stays on screen) ============ -->
+    <section class="story part-2" aria-label="The craft and the shop">
+      <div class="stage">
+
+        <div class="bg"><img src="images/bg-salon.jpg" alt=""></div>
+        <div class="shade"></div>
+        <div class="veil"></div>
+
+        <!-- the lamp in the upper right corner and its beam, falling diagonally to the lower left over the chair -->
+        <div class="p2-lamp" aria-hidden="true"></div>
+        <div class="p2-beam" aria-hidden="true"></div>
+        <canvas class="p2-dust" aria-hidden="true"></canvas>
+
+        <!-- overhead spotlight over the chair: a soft cone from above, a wash on the wall and a pool on the floor -->
+        <div class="p2-light" aria-hidden="true">
+          <div class="p2-wash"></div>
+          <div class="p2-pool"></div>
+        </div>
+
+        <!-- chair + glowing ring (the chair comes back in the last scenes) -->
+        <div class="chair-group">
+          <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="ring-bloom" cx="50" cy="50" r="48" pathLength="100"/>
+            <circle class="ring-glow" cx="50" cy="50" r="48" pathLength="100"/>
+            <circle class="ring-line" cx="50" cy="50" r="48" pathLength="100"/>
+          </svg>
+          <canvas class="ring-cv" aria-hidden="true"></canvas>
+          <video class="chair" src="videos/chair-spin.mp4" poster="images/chair.jpg" muted loop playsinline preload="auto" aria-label="Black leather barber chair slowly rotating"></video>
+          <canvas class="ring-cv ring-front" aria-hidden="true"></canvas>
+        </div>
+
+        <!-- the light catching the chair (glossy leather highlights) -->
+        <div class="p2-hilite" aria-hidden="true"></div>
+
+        <!-- floating grooming tools -->
+        <div class="tool t-clipper"><img src="images/tool-clipper.png" alt="Professional hair clipper"></div>
+        <div class="tool t-sc2"><img src="images/tool-scissors.png" alt="Barber shears"></div>
+        <div class="tool t-scissors"><video src="videos/scissors-opening.mp4" muted playsinline preload="auto" aria-label="Barber scissors opening"></video></div>
+
+        <!-- copy blocks (one per scene) -->
+        <div class="copy copy-3" id="about">
+          <p class="eyebrow">The Craft</p>
+          <h2 class="title">The Craft</h2>
+          <p class="lead">Every cut is a ritual. Sharpened steel, steady hands and over a decade of experience in every detail.</p>
+          <div class="actions">
+            <a class="btn-gold" href="#book" data-book>Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="copy copy-4">
+          <p class="eyebrow">Premium Grooming Experience</p>
+          <h2 class="title">Premium Grooming<br>Experience</h2>
+          <p class="lead">Step into a space built for comfort, conversation and a cut you'll be proud to walk out with.</p>
+          <div class="actions">
+            <a class="btn-gold" href="#book" data-book>Book Your Appointment</a>
+            <a class="btn-link" href="#services" data-goto="1:1.4">Explore Services <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="copy copy-5">
+          <p class="eyebrow">Premium CTA</p>
+          <h2 class="title">Your Next Look<br>Starts Here.</h2>
+          <p class="lead">Book in under a minute. Walk-ins welcome, appointments preferred.</p>
+          <div class="actions">
+            <a class="btn-gold btn-lg" href="#book" data-book>Book Appointment <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- progress dots -->
+        <div class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="downtown">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <a class="logo" href="#home" data-goto="top">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M15 14l18 20M33 14L15 34" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="14" cy="35.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="34" cy="35.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <span class="logo-text"><b>Gentry &amp; Blade</b><small>Barber Co.</small></span>
+        </a>
+        <div class="stores">
+          <a href="#"><i class="bi bi-google-play"></i><span><small>Get it on</small>Google Play</span></a>
+          <a href="#"><i class="bi bi-apple"></i><span><small>Download on the</small>App Store</span></a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>Home</h4>
+        <a href="#home" data-goto="top">Home</a>
+        <a href="#about" data-goto="2:0.2">About Us</a>
+        <a href="#services" data-goto="1:1.4">Services</a>
+        <a href="#downtown" data-goto="footer">Contact Us</a>
+      </div>
+
+      <div class="f-col">
+        <h4>Contact Us</h4>
+        <form class="search" onsubmit="return false">
+          <input type="text" placeholder="Search..." aria-label="Search">
+          <button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+        </form>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="f-col f-book" id="book">
+        <h4>Book Appointment</h4>
+        <p>Reserve your chair online or call us. We'll take care of the rest.</p>
+        <a class="btn-gold" href="#book" data-book>Book Appointment <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Copyright &copy; 2026 Gentry &amp; Blade</span><i aria-hidden="true">|</i>
+      <a href="#">Privacy Policy</a><i aria-hidden="true">|</i>
+      <a href="#">Terms &amp; Policy</a><i aria-hidden="true">|</i>
+      <a href="#">FAQ</a><i aria-hidden="true">|</i>
+      <a href="#">Disclaimer</a>
+    </div>
+  </footer>
+
+
+  <!-- booking window: opens from every "Book …" button and sends the request to WhatsApp (settings: js/config.js) -->
+  <div class="bk" id="booking" hidden data-lenis-prevent>
+    <div class="bk-panel" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+      <button class="bk-x" type="button" data-bk-close aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <form novalidate>
+        <p class="eyebrow">Book Appointment</p>
+        <h2 id="bk-title">Reserve your chair</h2>
+        <p class="bk-sub">Fill in the details and we'll confirm on WhatsApp.</p>
+        <div class="bk-grid">
+          <label>Full name<input name="name" type="text" required autocomplete="name" placeholder="Your name"></label>
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+ \(\)\-]{7,}" placeholder="+1 555 012 3456"></label>
+          <label class="bk-wide">Service<select name="service" required></select></label>
+          <label>Date<input name="date" type="date" required></label>
+          <label>Time<select name="time" required></select></label>
+          <label class="bk-wide">Notes <small>(optional)</small><textarea name="notes" rows="2" placeholder="Anything we should know?"></textarea></label>
+        </div>
+        <button class="btn-gold bk-send" type="submit"><i class="bi bi-whatsapp"></i> Send on WhatsApp</button>
+      </form>
+      <div class="bk-done" hidden>
+        <i class="bi bi-check2-circle"></i>
+        <h2>Almost done</h2>
+        <p>WhatsApp should have opened with your request ready. Press send there and we'll confirm your time.</p>
+        <button class="btn-gold" type="button" data-bk-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
